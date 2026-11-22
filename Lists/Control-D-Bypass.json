@@ -372,6 +372,13 @@
       }
     },
     {
+      "PK": "acer-connect.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "acwifi.com",
       "action": {
         "status": 1,
@@ -1429,6 +1436,13 @@
       }
     },
     {
+      "PK": "cudy.net",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "cust.blueprintrf.com",
       "action": {
         "status": 1,
@@ -1926,6 +1940,13 @@
       }
     },
     {
+      "PK": "homeylocal.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "hostkarma.junkemailfilter.com",
       "action": {
         "do": 1,
@@ -2416,6 +2437,20 @@
       }
     },
     {
+      "PK": "mijnmodem.kpn",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
+      "PK": "miwifi.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "mscwifi.com",
       "action": {
         "status": 1,
@@ -2430,10 +2465,24 @@
       }
     },
     {
+      "PK": "msirouter.login",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "mt1.datavalet.io",
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "mwlogin.net",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     },
     {
@@ -2679,6 +2728,20 @@
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "orbilogin.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
+      "PK": "orbilogin.net",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     },
     {
@@ -3291,6 +3354,13 @@
       }
     },
     {
+      "PK": "tendawifi.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "test-crm.southwestwifi.com",
       "action": {
         "status": 1,
@@ -3347,6 +3417,13 @@
       }
     },
     {
+      "PK": "tplinkdeco.net",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "tplinkeap.net",
       "action": {
         "status": 1,
@@ -3365,6 +3442,13 @@
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "tplinkplc.net",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     },
     {
