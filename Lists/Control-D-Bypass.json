@@ -2500,6 +2500,13 @@
       }
     },
     {
+      "PK": "my.meraki.com",
+      "action": {
+        "do": 1,
+        "status": 1
+      }
+    },
+    {
       "PK": "my.router",
       "action": {
         "status": 1,
@@ -2644,6 +2651,13 @@
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "nokiawifi.com",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     },
     {
@@ -3470,6 +3484,13 @@
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "tplogin.cn",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     },
     {
@@ -4352,6 +4373,13 @@
       "action": {
         "status": 1,
         "do": 1
+      }
+    },
+    {
+      "PK": "zyxel.box",
+      "action": {
+        "do": 1,
+        "status": 1
       }
     }
   ]
