@@ -1162,9 +1162,9 @@ cleanup_top_4_largest_groups() {
         return 1
     fi
 
-    log "Fetching groups for '$target_profile' (PK: $pid)..."
+    log "Fetching groups for '$target_profile'..."
     groups_json=$(get_profile_groups "$pid") || {
-        log "ERROR: Failed to fetch groups for profile PK '$pid'" >&2
+        log "ERROR: Failed to fetch groups for '$target_profile'" >&2
         return 1
     }
 
@@ -1184,9 +1184,9 @@ cleanup_top_4_largest_groups() {
     # Read each tab-separated line and delete the group
     while IFS=$'\t' read -r pk gname gcount; do
         [[ -z "$pk" || "$pk" == "null" ]] && continue
-        log "Deleting '$gname' (PK: $pk, Rules: $gcount)..."
+        log "Deleting '$gname' (Rules: $gcount)..."
         if ! delete_group_by_pk "$pid" "$pk"; then
-            log "ERROR: Failed to delete '$gname' (PK: $pk)" >&2
+            log "ERROR: Failed to delete '$gname'" >&2
         fi
     done <<< "$top_groups"
 }
