@@ -1149,6 +1149,48 @@ enable_bump_tls_all_devices() {
     rm -f "$local_body_file" "$local_hdr_file"
 }
 
+cleanup_top_4_largest_groups() {
+    local target_profile="Privacy and Security Profile"
+    local profiles_json pid groups_json top_groups pk gname gcount
+
+    log "Fetching profiles to locate '$target_profile'..."
+    profiles_json=$(get_all_profiles) || return 1
+
+    pid=$(find_profile_id "$profiles_json" "$target_profile")
+    if [[ -z "$pid" || "$pid" == "null" ]]; then
+        log "ERROR: Could not find profile '$target_profile'" >&2
+        return 1
+    fi
+
+    log "Fetching groups for '$target_profile' (PK: $pid)..."
+    groups_json=$(get_profile_groups "$pid") || {
+        log "ERROR: Failed to fetch groups for profile PK '$pid'" >&2
+        return 1
+    }
+
+    # Sort descending by .count, take top 4, and output tab-separated: PK, group name, count
+    top_groups=$(jq -r '
+        .body.groups 
+        | sort_by(-(.count // 0)) 
+        | .[0:4][] 
+        | "\(.PK)\t\(.group // "Unnamed")\t\(.count // 0)"
+    ' 2>/dev/null <<< "$groups_json")
+
+    if [[ -z "$top_groups" ]]; then
+        log "No groups found to delete in '$target_profile'."
+        return 0
+    fi
+
+    # Read each tab-separated line and delete the group
+    while IFS=$'\t' read -r pk gname gcount; do
+        [[ -z "$pk" || "$pk" == "null" ]] && continue
+        log "Deleting '$gname' (PK: $pk, Rules: $gcount)..."
+        if ! delete_group_by_pk "$pid" "$pk"; then
+            log "ERROR: Failed to delete '$gname' (PK: $pk)" >&2
+        fi
+    done <<< "$top_groups"
+}
+
 main() {
     local fname cachefile dl_status
     local skipped=0 downloaded=0 failed=0
@@ -1195,6 +1237,7 @@ main() {
 
     # Execute the device update process at completion of all profile loops
     enable_bump_tls_all_devices
+    cleanup_top_4_largest_groups
 
     log "========================================"
     log "ControlD Sync v${VERSION}"
