@@ -90,7 +90,7 @@ names = ["Privacy and Security Profile", "VPN-Replacement Profile - Mine", "VPN-
 # =============================================================================
 
 [profile_folders]
-"Privacy and Security Profile"       = ["Personal unBlock List", "Ultimate Known Issues Allow", "Control D Bypass", "Spam TLDs Combined", "Do Not Log", "Personal Block List", "Native Tracker Adobe", "Native Tracker Brave", "Native Tracker Meta", "Native Tracker Gaming", "Native Tracker Matomo Analytics", "Native Tracker Mozilla", "Native Tracker NVIDIA", "Native Tracker Oracle", "Native Tracker Sentry", "Native Tracker Twitter", "Native Tracker Unity", "Unsafe Domains", "Native Tracker Yahoo!", "Native Tracker Yandex", "Badware Hoster", "Native Tracker Amazon", "Native Tracker Apple", "Native Tracker Huawei", "Native Tracker LG webOS", "Native Tracker Microsoft", "Native Tracker Oppo Realme", "Native Tracker Roku", "Native Tracker Samsung", "Native Tracker TikTok Aggressive", "Native Tracker Vivo", "Native Tracker Xiaomi", "No Safesearch Support", "Apple Private Relay Block"]
-"VPN-Replacement Profile - Mine"     = ["Redirect to Custom"]
-"VPN-Replacement Profile - Olivia"   = ["Redirect to Custom"]
-"VPN-Replacement Profile - Router"   = ["Redirect to Custom"]
+"Privacy and Security Profile"       = ["Spam IDNs", "Spam TLDs Light", "Badware Hoster"]
+"VPN-Replacement Profile - Mine"     = ["Ultimate Known Issues Allow"]
+"VPN-Replacement Profile - Olivia"   = ["Ultimate Known Issues Allow"]
+"VPN-Replacement Profile - Router"   = ["Ultimate Known Issues Allow"]
