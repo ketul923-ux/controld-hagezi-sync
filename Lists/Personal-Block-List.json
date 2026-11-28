@@ -64,13 +64,6 @@
       }
     },
     {
-      "PK": "cdn.optimizely.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "fundingchoicesmessages.google.com",
       "action": {
         "do": 0,
@@ -78,21 +71,7 @@
       }
     },
     {
-      "PK": "www.googletagmanager.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "www.facebook.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "us.i.posthog.com",
       "action": {
         "do": 0,
         "status": 1
