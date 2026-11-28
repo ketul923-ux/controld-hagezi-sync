@@ -8,13 +8,6 @@
   },
   "rules": [
     {
-      "PK": "s.youtube.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "ads.youtube.com",
       "action": {
         "do": 0,
@@ -23,20 +16,6 @@
     },
     {
       "PK": "fcmatch.youtube.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "redirector.googlevideo.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "click.mailchimp.com",
       "action": {
         "do": 0,
         "status": 1
@@ -71,28 +50,7 @@
       }
     },
     {
-      "PK": "www.facebook.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "www.redditstatic.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "d.line-scdn.net",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "s.pinimg.com",
       "action": {
         "do": 0,
         "status": 1
@@ -121,13 +79,6 @@
     },
     {
       "PK": "connect.facebook.net",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "i.instagram.com",
       "action": {
         "do": 0,
         "status": 1
@@ -246,34 +197,6 @@
       }
     },
     {
-      "PK": "dai.google.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "ssl.p.jwpcdn.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "mssl.fwmrm.net",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "!#US",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "use-application-dns.net",
       "action": {
         "do": 0,
@@ -282,13 +205,6 @@
     },
     {
       "PK": "dns-tunnel-check.googlezip.net",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "example.com",
       "action": {
         "do": 0,
         "status": 1
@@ -309,7 +225,7 @@
       }
     },
     {
-      "PK": "careers.hotjar.com",
+      "PK": "static.hotjar.com",
       "action": {
         "do": 0,
         "status": 1
@@ -519,13 +435,6 @@
       }
     },
     {
-      "PK": "vid.vidyard.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "ads.deezer.com",
       "action": {
         "do": 0,
@@ -534,20 +443,6 @@
     },
     {
       "PK": "ads.iheart.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "impact.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "trk.impact.com",
       "action": {
         "do": 0,
         "status": 1
@@ -589,13 +484,6 @@
       }
     },
     {
-      "PK": "malware.testcategory.com",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
       "PK": "xz.fbcdn.net",
       "action": {
         "do": 0,
@@ -610,49 +498,7 @@
       }
     },
     {
-      "PK": "*file.bin",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "216.58.202.4.in-addr.arpa",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "google.com.onion",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "lb.*udp.0.50.168.192.in-addr.arpa",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "lb.*udp.6.0.0.192.in-addr.arpa",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "db.*udp.0.50.168.192.in-addr.arpa",
-      "action": {
-        "do": 0,
-        "status": 1
-      }
-    },
-    {
-      "PK": "b.*udp.0.50.168.192.in-addr.arpa",
+      "PK": "!#US",
       "action": {
         "do": 0,
         "status": 1
