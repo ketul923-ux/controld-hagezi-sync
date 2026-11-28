@@ -10,15 +10,6 @@
   },
   "rules": [
     {
-      "PK": "clientstream.launchdarkly.com",
-      "action": {
-        "do": 2,
-        "status": 1,
-        "via": "23.171.240.158",
-        "via_v6": "2606:1a40:3000:4800:0000:0000:0000:0158"
-      }
-    },
-    {
       "PK": "rgom10-asus-en.url.trendmicro.com",
       "action": {
         "do": 2,
@@ -73,34 +64,7 @@
       }
     },
     {
-      "PK": "contents2.00110.citi.com",
-      "action": {
-        "do": 2,
-        "status": 1,
-        "via": "23.171.240.158",
-        "via_v6": "2606:1a40:3000:4800:0000:0000:0000:0158"
-      }
-    },
-    {
       "PK": "teams.events.data.microsoft.com",
-      "action": {
-        "do": 2,
-        "status": 1,
-        "via": "23.171.240.158",
-        "via_v6": "2606:1a40:3000:4800:0000:0000:0000:0158"
-      }
-    },
-    {
-      "PK": "p.controld.com",
-      "action": {
-        "do": 2,
-        "status": 1,
-        "via": "23.171.240.158",
-        "via_v6": "2606:1a40:3000:4800:0000:0000:0000:0158"
-      }
-    },
-    {
-      "PK": "graph.facebook.com",
       "action": {
         "do": 2,
         "status": 1,
