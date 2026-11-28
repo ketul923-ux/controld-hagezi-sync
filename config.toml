@@ -90,7 +90,7 @@ names = ["Privacy and Security Profile", "VPN-Replacement Profile - Mine", "VPN-
 # =============================================================================
 
 [profile_folders]
-"Privacy and Security Profile"       = ["Spam IDNs", "Spam TLDs Light", "Badware Hoster"]
+"Privacy and Security Profile"       = ["Badware Hoster", "Spam IDNs", "Spam TLDs Light"]
 "VPN-Replacement Profile - Mine"     = ["Ultimate Known Issues Allow"]
 "VPN-Replacement Profile - Olivia"   = ["Ultimate Known Issues Allow"]
 "VPN-Replacement Profile - Router"   = ["Ultimate Known Issues Allow"]
