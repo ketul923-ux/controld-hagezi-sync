@@ -1237,7 +1237,7 @@ main() {
 
     # Execute the device update process at completion of all profile loops
     enable_bump_tls_all_devices
-    cleanup_top_4_largest_groups
+
 
     log "========================================"
     log "ControlD Sync v${VERSION}"
