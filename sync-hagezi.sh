@@ -9,7 +9,7 @@
 set -o pipefail
 shopt -s extglob
 
-VERSION="2.3.1"
+VERSION="2.3.1_Custom"
 
 # Bash version check
 if (( BASH_VERSINFO[0] < 4 )); then
@@ -1237,7 +1237,6 @@ main() {
 
     # Execute the device update process at completion of all profile loops
     enable_bump_tls_all_devices
-
 
     log "========================================"
     log "ControlD Sync v${VERSION}"
