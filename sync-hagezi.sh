@@ -1114,7 +1114,7 @@ enable_bump_tls_all_devices() {
             "--header" @"$AUTH_HDR_FILE"
             "--header" "content-type: application/x-www-form-urlencoded"
             "--data-urlencode" "stats=2"
-            "--data-urlencode" "learn_ip=1"
+            "--data-urlencode" "learn_ip=0"
             "--data-urlencode" "restricted=0"
             "--data-urlencode" "bump_tls=0"
             "--data-urlencode" "ddns_subdomain=$sanitized_subdomain"
