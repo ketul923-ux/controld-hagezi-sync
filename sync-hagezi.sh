@@ -1236,7 +1236,7 @@ main() {
     mkdir -p "$SYNC_CACHE"
 
     # Execute the device update process at completion of all profile loops
-    enable_bump_tls_all_devices
+    ## enable_bump_tls_all_devices
 
     log "========================================"
     log "ControlD Sync v${VERSION}"
