@@ -5,7 +5,7 @@ on:
     workflows: ["Check and Sync HaGeZi to ControlD"]
     types: [completed]
   schedule:
-    - cron: '55 */23 * * *'
+    # - cron: '55 */23 * * *'
   workflow_dispatch:
     inputs:
       force_delete_all:
