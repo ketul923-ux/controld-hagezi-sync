@@ -1,7 +1,7 @@
 name: Sync and Modify Adblock Lists
 
 on:
-  schedule:
+  # schedule:
     # Runs at minute 15 every 23 hours
     # - cron: '15 */23 * * *'
   workflow_dispatch: # Allows you to run this manually from the Actions tab
