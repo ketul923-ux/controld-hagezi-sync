@@ -90,4 +90,4 @@ names = ["Universal Profile"]
 # =============================================================================
 
 [profile_folders]
-"Universal Profile" = ["Spam TLDs Allow", "Native Tracker Amazon", "Native Tracker Apple", "Native Tracker Huawei", "Native Tracker LG webOS", "Native Tracker Microsoft", "Native Tracker Oppo Realme", "Native Tracker Roku", "Native Tracker Samsung", "Native Tracker TikTok Aggressive", "Native Tracker Vivo", "Native Tracker Xiaomi", "Spam IDNs", "Most Abused TLDs"]
+"Universal Profile" = ["Native Tracker Amazon", "Native Tracker Apple", "Native Tracker Huawei", "Native Tracker LG webOS", "Native Tracker Microsoft", "Native Tracker Oppo Realme", "Native Tracker Roku", "Native Tracker Samsung", "Native Tracker TikTok Aggressive", "Native Tracker Vivo", "Native Tracker Xiaomi", "Spam IDNs", "Most Abused TLDs"]
